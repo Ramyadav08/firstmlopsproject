@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+mlflow
+notebook
+python-box
+pyYAML
+tqdm
+ensure
+joblib
+types-pyYAML
+ipykernel
+Flask
+Flask-cors
