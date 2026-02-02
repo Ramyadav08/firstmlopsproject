@@ -1,98 +1,103 @@
-import os 
-import sys
-from src.firstmlopsproject import Logger
+import os
+import yaml
+from src.firstmlopsproject import logger
 import json
 import joblib
-import yaml
-from pathlib import Path
 from ensure import ensure_annotations
 from box import ConfigBox
+from pathlib import Path
 from typing import Any
 from box.exceptions import BoxValueError
 
+
 @ensure_annotations
 def read_yaml(path_to_yaml: Path) -> ConfigBox:
-    """Reads a YAML file and returns its contents as a ConfigBox object.
+    """reads yaml file and returns
 
     Args:
-        filepath (Path): The path to the YAML file.
+        path_to_yaml (str): path like input
+
+    Raises:
+        ValueError: if yaml file is empty
+        e: empty file
 
     Returns:
-        ConfigBox: The contents of the YAML file as a ConfigBox object.
+        ConfigBox: ConfigBox type
     """
     try:
-        with open(path_to_yaml, "r") as yaml_file:
+        with open(path_to_yaml) as yaml_file:
             content = yaml.safe_load(yaml_file)
-            Logger.info(f"YAML file read successfully from: {path_to_yaml}")
+            logger.info(f"yaml file: {path_to_yaml} loaded successfully")
             return ConfigBox(content)
     except BoxValueError:
-        raise ValueError("YAML file is empty or has invalid format")
+        raise ValueError("yaml file is empty")
     except Exception as e:
-        raise e 
+        raise e
         
-@ensure_annotations
-def create_directories(path_to_directories: list[Path]) -> None:
-    """Creates directories if they do not exist.
+
+
+def create_directories(path_to_directories: list, verbose=True):
+    """create list of directories
 
     Args:
-        path_to_directories (list[Path]): List of directory paths to create.
+        path_to_directories (list): list of path of directories
+        ignore_log (bool, optional): ignore if multiple dirs is to be created. Defaults to False.
     """
     for path in path_to_directories:
         os.makedirs(path, exist_ok=True)
         if verbose:
-            Logger.info(f"Directory created at: {path}")
-        
-        
+            logger.info(f"created directory at: {path}")
+
 @ensure_annotations
-def save_json(path: Path, data: dict[str, Any]) -> None:
-    """Saves a dictionary as a JSON file.
+def save_json(path: Path, data: dict):
+    """save json data
 
     Args:
-        path (Path): The path where the JSON file will be saved.
-        data (dict[str, Any]): The dictionary to save as JSON.
+        path (Path): path to json file
+        data (dict): data to be saved in json file
     """
-    with open(path, "w") as json_file:
-        json.dump(data, json_file, indent=4)
-    Logger.info(f"JSON file saved at: {path}")
-    
+    with open(path, "w") as f:
+        json.dump(data, f, indent=4)
+
+    logger.info(f"json file saved at: {path}")
+
 @ensure_annotations
-def load_json(path: Path) -> dict[str, Any]:
-    """Loads a JSON file and returns its contents as a dictionary.
+def load_json(path: Path) -> ConfigBox:
+    """load json files data
 
     Args:
-        path (Path): The path to the JSON file.
+        path (Path): path to json file
 
     Returns:
-        dict[str, Any]: The contents of the JSON file as a dictionary.
+        ConfigBox: data as class attributes instead of dict
     """
-    with open(path, "r") as json_file:
-        data = json.load(json_file)
-    Logger.info(f"JSON file loaded from: {path}")
-    return ConfigBox(data)
+    with open(path) as f:
+        content = json.load(f)
+
+    logger.info(f"json file loaded succesfully from: {path}")
+    return ConfigBox(content)
 
 @ensure_annotations
-def save_bin(file_path: Path, data: Any) -> None:
-    """Saves data to a binary file using joblib.
+def save_bin(data: Any, path: Path):
+    """save binary file
 
     Args:
-        file_path (Path): The path where the binary file will be saved.
-        data (Any): The data to save.
+        data (Any): data to be saved as binary
+        path (Path): path to binary file
     """
-    with open(file_path, "wb") as bin_file:
-        joblib.dump(data, bin_file)
-    Logger.info(f"Binary file saved at: {file_path}")
-    
+    joblib.dump(value=data, filename=path)
+    logger.info(f"binary file saved at: {path}")
+
 @ensure_annotations
-def load_bin(file_path: Path) -> Any:
-    """Loads data from a binary file using joblib.
+def load_bin(path: Path) -> Any:
+    """load binary data
 
     Args:
-        file_path (Path): The path to the binary file.
+        path (Path): path to binary file
 
     Returns:
-        Any: The data loaded from the binary file.
+        Any: object stored in the file
     """
-    with open(file_path, "rb") as bin_file:
-        data = joblib.load(bin_file)
-    Logger.info(f"Binary file loaded from: {file_path}")
+    data = joblib.load(path)
+    logger.info(f"binary file loaded from: {path}")
     return data

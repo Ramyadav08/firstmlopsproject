@@ -16,4 +16,4 @@ logging.basicConfig(
     ]
 )
 
-Logger=logging.getLogger("firstmlopsproject")
+logger=logging.getLogger("firstmlopsproject")

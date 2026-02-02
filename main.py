@@ -1,2 +1,2 @@
-from src.firstmlopsproject import Logger
-Logger.info("First MLOps Project initialized!")
+from src.firstmlopsproject import logger
+logger.info("First MLOps Project initialized!")
