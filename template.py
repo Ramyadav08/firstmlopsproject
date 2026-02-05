@@ -27,7 +27,7 @@ list_of_files=[
     "schema.yaml",
     "main.py",
     "Dockerfile",
-    ".dockerignore"
+    ".dockerignore",
     "setup.py",
     "research/research.ipynb",
     "templates/index.html"
