@@ -122,3 +122,138 @@ x==========x]
 [2026-02-07 00:44:23,859: INFO: main: >>>>>> Stage Data Transformation Stage completed <<<<<<
 
 x==========x]
+[2026-02-07 00:56:32,074: INFO: main: >>>>>> Data Ingestion Stage started <<<<<]
+[2026-02-07 00:56:32,076: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 00:56:32,077: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 00:56:32,078: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 00:56:32,078: INFO: common: created directory at: artifacts]
+[2026-02-07 00:56:32,078: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-02-07 00:56:32,078: INFO: data_ingestion: file already exists]
+[2026-02-07 00:56:32,079: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<
+
+x==========x]
+[2026-02-07 00:56:32,079: INFO: main: >>>>>> Stage Data Validation Stage started <<<<<<]
+[2026-02-07 00:56:32,080: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 00:56:32,080: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 00:56:32,081: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 00:56:32,081: INFO: common: created directory at: artifacts]
+[2026-02-07 00:56:32,081: INFO: common: created directory at: artifacts/data_validation]
+[2026-02-07 00:56:32,086: INFO: main: >>>>>> Stage Data Validation Stage completed <<<<<<
+
+x==========x]
+[2026-02-07 00:56:32,086: INFO: main: >>>>>> Stage Data Transformation Stage started <<<<<<]
+[2026-02-07 00:56:32,086: ERROR: data_transform_pipeline: Data Validation failed. Data Transformation cannot be initiated.]
+Traceback (most recent call last):
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/src/firstmlopsproject/pipelines/data_transform_pipeline.py", line 22, in initiate_data_transformation
+    raise Exception("Data Validation failed. Data Transformation cannot be initiated.")
+Exception: Data Validation failed. Data Transformation cannot be initiated.
+[2026-02-07 00:56:32,086: ERROR: main: Data Validation failed. Data Transformation cannot be initiated.]
+Traceback (most recent call last):
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/main.py", line 33, in <module>
+    data_transformation_pipeline.initiate_data_transformation()
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/src/firstmlopsproject/pipelines/data_transform_pipeline.py", line 25, in initiate_data_transformation
+    raise e
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/src/firstmlopsproject/pipelines/data_transform_pipeline.py", line 22, in initiate_data_transformation
+    raise Exception("Data Validation failed. Data Transformation cannot be initiated.")
+Exception: Data Validation failed. Data Transformation cannot be initiated.
+[2026-02-07 00:57:23,097: INFO: main: >>>>>> Data Ingestion Stage started <<<<<]
+[2026-02-07 00:57:23,098: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 00:57:23,098: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 00:57:23,099: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 00:57:23,099: INFO: common: created directory at: artifacts]
+[2026-02-07 00:57:23,099: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-02-07 00:57:23,099: INFO: data_ingestion: file already exists]
+[2026-02-07 00:57:23,100: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<
+
+x==========x]
+[2026-02-07 00:57:23,100: INFO: main: >>>>>> Stage Data Validation Stage started <<<<<<]
+[2026-02-07 00:57:23,101: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 00:57:23,101: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 00:57:23,102: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 00:57:23,102: INFO: common: created directory at: artifacts]
+[2026-02-07 00:57:23,102: INFO: common: created directory at: artifacts/data_validation]
+[2026-02-07 00:57:23,105: INFO: main: >>>>>> Stage Data Validation Stage completed <<<<<<
+
+x==========x]
+[2026-02-07 00:57:23,105: INFO: main: >>>>>> Stage Data Transformation Stage started <<<<<<]
+[2026-02-07 00:57:23,105: ERROR: data_transform_pipeline: empty separator]
+Traceback (most recent call last):
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/src/firstmlopsproject/pipelines/data_transform_pipeline.py", line 15, in initiate_data_transformation
+    status=f.read().split("")[-1]
+           ^^^^^^^^^^^^^^^^^^
+ValueError: empty separator
+[2026-02-07 00:57:23,105: ERROR: main: empty separator]
+Traceback (most recent call last):
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/main.py", line 33, in <module>
+    data_transformation_pipeline.initiate_data_transformation()
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/src/firstmlopsproject/pipelines/data_transform_pipeline.py", line 25, in initiate_data_transformation
+    raise e
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/src/firstmlopsproject/pipelines/data_transform_pipeline.py", line 15, in initiate_data_transformation
+    status=f.read().split("")[-1]
+           ^^^^^^^^^^^^^^^^^^
+ValueError: empty separator
+[2026-02-07 00:58:31,142: INFO: main: >>>>>> Data Ingestion Stage started <<<<<]
+[2026-02-07 00:58:31,143: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 00:58:31,143: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 00:58:31,144: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 00:58:31,144: INFO: common: created directory at: artifacts]
+[2026-02-07 00:58:31,144: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-02-07 00:58:31,144: INFO: data_ingestion: file already exists]
+[2026-02-07 00:58:31,145: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<
+
+x==========x]
+[2026-02-07 00:58:31,145: INFO: main: >>>>>> Stage Data Validation Stage started <<<<<<]
+[2026-02-07 00:58:31,146: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 00:58:31,146: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 00:58:31,147: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 00:58:31,147: INFO: common: created directory at: artifacts]
+[2026-02-07 00:58:31,147: INFO: common: created directory at: artifacts/data_validation]
+[2026-02-07 00:58:31,150: INFO: main: >>>>>> Stage Data Validation Stage completed <<<<<<
+
+x==========x]
+[2026-02-07 00:58:31,150: INFO: main: >>>>>> Stage Data Transformation Stage started <<<<<<]
+[2026-02-07 00:58:31,150: ERROR: data_transform_pipeline: Data Validation failed. Data Transformation cannot be initiated.]
+Traceback (most recent call last):
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/src/firstmlopsproject/pipelines/data_transform_pipeline.py", line 22, in initiate_data_transformation
+    raise Exception("Data Validation failed. Data Transformation cannot be initiated.")
+Exception: Data Validation failed. Data Transformation cannot be initiated.
+[2026-02-07 00:58:31,150: ERROR: main: Data Validation failed. Data Transformation cannot be initiated.]
+Traceback (most recent call last):
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/main.py", line 33, in <module>
+    data_transformation_pipeline.initiate_data_transformation()
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/src/firstmlopsproject/pipelines/data_transform_pipeline.py", line 25, in initiate_data_transformation
+    raise e
+  File "/Users/ramrekhayadav/mlops/firstmlopsproject/src/firstmlopsproject/pipelines/data_transform_pipeline.py", line 22, in initiate_data_transformation
+    raise Exception("Data Validation failed. Data Transformation cannot be initiated.")
+Exception: Data Validation failed. Data Transformation cannot be initiated.
+[2026-02-07 01:00:22,560: INFO: main: >>>>>> Data Ingestion Stage started <<<<<]
+[2026-02-07 01:00:22,561: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 01:00:22,562: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 01:00:22,563: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 01:00:22,563: INFO: common: created directory at: artifacts]
+[2026-02-07 01:00:22,563: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-02-07 01:00:22,563: INFO: data_ingestion: file already exists]
+[2026-02-07 01:00:22,564: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<
+
+x==========x]
+[2026-02-07 01:00:22,565: INFO: main: >>>>>> Stage Data Validation Stage started <<<<<<]
+[2026-02-07 01:00:22,565: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 01:00:22,565: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 01:00:22,566: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 01:00:22,566: INFO: common: created directory at: artifacts]
+[2026-02-07 01:00:22,566: INFO: common: created directory at: artifacts/data_validation]
+[2026-02-07 01:00:22,570: INFO: main: >>>>>> Stage Data Validation Stage completed <<<<<<
+
+x==========x]
+[2026-02-07 01:00:22,571: INFO: main: >>>>>> Stage Data Transformation Stage started <<<<<<]
+[2026-02-07 01:00:22,571: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 01:00:22,572: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 01:00:22,572: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 01:00:22,572: INFO: common: created directory at: artifacts]
+[2026-02-07 01:00:22,572: INFO: common: created directory at: artifacts/data_transformation]
+[2026-02-07 01:00:22,583: INFO: data_transform: splitting the data into train and test and saved in artifacts/data_transformation]
+[2026-02-07 01:00:22,583: INFO: data_transform: train data shape: (1199, 12)]
+[2026-02-07 01:00:22,583: INFO: data_transform: test data shape: (400, 12)]
+[2026-02-07 01:00:22,583: INFO: main: >>>>>> Stage Data Transformation Stage completed <<<<<<
+
+x==========x]
