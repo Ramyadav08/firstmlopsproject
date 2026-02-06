@@ -83,3 +83,42 @@ x==========x]
 [2026-02-06 23:06:47,866: INFO: main: >>>>>> Stage Data Validation Stage completed <<<<<<
 
 x==========x]
+[2026-02-06 23:56:35,797: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-06 23:56:35,803: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-06 23:56:35,804: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-06 23:56:35,806: INFO: common: created directory at: artifacts]
+[2026-02-06 23:56:35,807: INFO: common: created directory at: artifacts/data_transformation]
+[2026-02-06 23:56:35,859: INFO: 3677842816: splitting the data into train and test and saved in artifacts/data_transformation]
+[2026-02-06 23:56:35,860: INFO: 3677842816: train data shape: (1199, 12)]
+[2026-02-06 23:56:35,860: INFO: 3677842816: test data shape: (400, 12)]
+[2026-02-07 00:44:23,831: INFO: main: >>>>>> Data Ingestion Stage started <<<<<]
+[2026-02-07 00:44:23,832: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 00:44:23,833: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 00:44:23,834: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 00:44:23,835: INFO: common: created directory at: artifacts]
+[2026-02-07 00:44:23,835: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-02-07 00:44:23,835: INFO: data_ingestion: file already exists]
+[2026-02-07 00:44:23,837: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<
+
+x==========x]
+[2026-02-07 00:44:23,837: INFO: main: >>>>>> Stage Data Validation Stage started <<<<<<]
+[2026-02-07 00:44:23,838: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 00:44:23,838: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 00:44:23,838: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 00:44:23,838: INFO: common: created directory at: artifacts]
+[2026-02-07 00:44:23,839: INFO: common: created directory at: artifacts/data_validation]
+[2026-02-07 00:44:23,843: INFO: main: >>>>>> Stage Data Validation Stage completed <<<<<<
+
+x==========x]
+[2026-02-07 00:44:23,843: INFO: main: >>>>>> Stage Data Transformation Stage started <<<<<<]
+[2026-02-07 00:44:23,844: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-07 00:44:23,844: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-07 00:44:23,845: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-07 00:44:23,845: INFO: common: created directory at: artifacts]
+[2026-02-07 00:44:23,845: INFO: common: created directory at: artifacts/data_transformation]
+[2026-02-07 00:44:23,859: INFO: data_transform: splitting the data into train and test and saved in artifacts/data_transformation]
+[2026-02-07 00:44:23,859: INFO: data_transform: train data shape: (1199, 12)]
+[2026-02-07 00:44:23,859: INFO: data_transform: test data shape: (400, 12)]
+[2026-02-07 00:44:23,859: INFO: main: >>>>>> Stage Data Transformation Stage completed <<<<<<
+
+x==========x]
