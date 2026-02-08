@@ -1,7 +1,7 @@
 from src.firstmlopsproject.constants import *
 from src.firstmlopsproject.utils.common import create_directories,read_yaml
 
-from src.firstmlopsproject.entities.config_entity import (DataIngestionConfig,DataValidationConfig,DataTransformationConfig)
+from src.firstmlopsproject.entities.config_entity import (DataIngestionConfig,DataValidationConfig,DataTransformationConfig,DataModelTrainConfig)
 
 
 class ConfigurationManager:
@@ -49,3 +49,21 @@ class ConfigurationManager:
             data_path=config.data_path
             )
         return data_transformation_config
+    
+    #model training config
+    def get_data_ModelTrain_config(self)->DataModelTrainConfig:
+        config=self.config.model_trainer
+        params=self.params.ElasticNet
+        schema=self.schema.TARGET_COLUMN
+        create_directories([config.root_dir])
+        
+        data_ModelTrain_config=DataModelTrainConfig(
+            root_dir=config.root_dir,
+            train_data_path=config.train_data_path,
+            test_data_path=config.test_data_path,
+            model_name=config.model_name,
+            alpha=params.alpha,
+            l1_ratio=params.l1_ratio,
+            target_col=schema.name
+            )
+        return data_ModelTrain_config

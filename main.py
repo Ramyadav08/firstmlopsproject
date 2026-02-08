@@ -2,6 +2,7 @@ from src.firstmlopsproject import logger
 from src.firstmlopsproject.pipelines.data_ingestion_pipeline import DataIngestionPipeline
 from src.firstmlopsproject.pipelines.data_validation_pipeline import DataValidationPipeline
 from src.firstmlopsproject.pipelines.data_transform_pipeline import DataTransformationPipeline
+from src.firstmlopsproject.pipelines.data_training_pipeline import DataTrainingPipeline
 
 STAGE_NAME="Data Ingestion Stage"
 
@@ -37,3 +38,13 @@ except Exception as e:
     raise e
     
     
+STAGE_NAME="Model Training Stage"
+
+try:
+    logger.info(f">>>>>> Stage {STAGE_NAME} started <<<<<<")
+    data_training_pipeline=DataTrainingPipeline()
+    data_training_pipeline.initiate_data_training()
+    logger.info(f">>>>>> Stage {STAGE_NAME} completed <<<<<<\n\nx==========x")
+except Exception as e:
+    logger.exception(e)
+    raise e
