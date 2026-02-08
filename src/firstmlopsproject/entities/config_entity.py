@@ -37,10 +37,10 @@ class DataModelTrainConfig:
 
 @dataclass
 class DataModelEvaluationConfig:
-    root_dir: Path
+    root_dir: Path 
     model_path: Path
     test_data_path: Path
     metric_file_name: Path
-    all_params: Dict
+    all_params:dict
     target_col: str
     mlflow_uri: str

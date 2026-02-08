@@ -452,3 +452,53 @@ TypeError: DataModelEvaluationConfig.__init__() got an unexpected keyword argume
 [2026-02-08 17:35:22,070: INFO: common: created directory at: artifacts]
 [2026-02-08 17:35:22,071: INFO: common: created directory at: artifacts/model_evaluation]
 [2026-02-08 17:35:23,381: INFO: common: json file saved at: artifacts/model_evaluation/metric.json]
+[2026-02-08 18:22:50,564: INFO: main: >>>>>> Data Ingestion Stage started <<<<<]
+[2026-02-08 18:22:50,566: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 18:22:50,566: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 18:22:50,567: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 18:22:50,567: INFO: common: created directory at: artifacts]
+[2026-02-08 18:22:50,567: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-02-08 18:22:50,567: INFO: data_ingestion: file already exists]
+[2026-02-08 18:22:50,568: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<
+
+x==========x]
+[2026-02-08 18:22:50,568: INFO: main: >>>>>> Stage Data Validation Stage started <<<<<<]
+[2026-02-08 18:22:50,569: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 18:22:50,570: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 18:22:50,570: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 18:22:50,571: INFO: common: created directory at: artifacts]
+[2026-02-08 18:22:50,571: INFO: common: created directory at: artifacts/data_validation]
+[2026-02-08 18:22:50,574: INFO: main: >>>>>> Stage Data Validation Stage completed <<<<<<
+
+x==========x]
+[2026-02-08 18:22:50,574: INFO: main: >>>>>> Stage Data Transformation Stage started <<<<<<]
+[2026-02-08 18:22:50,575: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 18:22:50,575: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 18:22:50,576: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 18:22:50,576: INFO: common: created directory at: artifacts]
+[2026-02-08 18:22:50,576: INFO: common: created directory at: artifacts/data_transformation]
+[2026-02-08 18:22:50,586: INFO: data_transform: splitting the data into train and test and saved in artifacts/data_transformation]
+[2026-02-08 18:22:50,586: INFO: data_transform: train data shape: (1199, 12)]
+[2026-02-08 18:22:50,586: INFO: data_transform: test data shape: (400, 12)]
+[2026-02-08 18:22:50,586: INFO: main: >>>>>> Stage Data Transformation Stage completed <<<<<<
+
+x==========x]
+[2026-02-08 18:22:50,586: INFO: main: >>>>>> Stage Model Training Stage started <<<<<<]
+[2026-02-08 18:22:50,587: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 18:22:50,588: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 18:22:50,588: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 18:22:50,588: INFO: common: created directory at: artifacts]
+[2026-02-08 18:22:50,588: INFO: common: created directory at: artifacts/model_trainer]
+[2026-02-08 18:22:50,592: INFO: main: >>>>>> Stage Model Training Stage completed <<<<<<
+
+x==========x]
+[2026-02-08 18:22:50,592: INFO: main: >>>>>> Stage Model Evaluation Stage started <<<<<<]
+[2026-02-08 18:22:50,594: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 18:22:50,594: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 18:22:50,595: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 18:22:50,595: INFO: common: created directory at: artifacts]
+[2026-02-08 18:22:50,595: INFO: common: created directory at: artifacts/model_evaluation]
+[2026-02-08 18:22:51,931: INFO: common: json file saved at: artifacts/model_evaluation/metric.json]
+[2026-02-08 18:23:07,955: INFO: main: >>>>>> Stage Model Evaluation Stage completed <<<<<<
+
+x==========x]
