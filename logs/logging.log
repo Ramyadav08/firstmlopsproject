@@ -502,3 +502,78 @@ x==========x]
 [2026-02-08 18:23:07,955: INFO: main: >>>>>> Stage Model Evaluation Stage completed <<<<<<
 
 x==========x]
+[2026-02-08 19:17:47,598: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.1.10:8080]
+[2026-02-08 19:17:47,598: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2026-02-08 19:18:06,540: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:18:06] "GET / HTTP/1.1" 200 -]
+[2026-02-08 19:18:06,565: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:18:06] "[33mGET /static/assets/img/form-v9.jpg HTTP/1.1[0m" 404 -]
+[2026-02-08 19:18:06,616: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:18:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -]
+[2026-02-08 19:18:27,339: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:18:27] "GET / HTTP/1.1" 200 -]
+[2026-02-08 19:18:27,400: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:18:27] "[33mGET /static/assets/img/form-v9.jpg HTTP/1.1[0m" 404 -]
+[2026-02-08 19:18:27,413: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:18:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -]
+[2026-02-08 19:18:56,862: INFO: main: >>>>>> Data Ingestion Stage started <<<<<]
+[2026-02-08 19:18:56,863: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 19:18:56,865: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 19:18:56,866: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 19:18:56,866: INFO: common: created directory at: artifacts]
+[2026-02-08 19:18:56,866: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-02-08 19:18:56,866: INFO: data_ingestion: file already exists]
+[2026-02-08 19:18:56,867: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<
+
+x==========x]
+[2026-02-08 19:18:56,867: INFO: main: >>>>>> Stage Data Validation Stage started <<<<<<]
+[2026-02-08 19:18:56,868: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 19:18:56,869: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 19:18:56,869: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 19:18:56,869: INFO: common: created directory at: artifacts]
+[2026-02-08 19:18:56,869: INFO: common: created directory at: artifacts/data_validation]
+[2026-02-08 19:18:56,875: INFO: main: >>>>>> Stage Data Validation Stage completed <<<<<<
+
+x==========x]
+[2026-02-08 19:18:56,875: INFO: main: >>>>>> Stage Data Transformation Stage started <<<<<<]
+[2026-02-08 19:18:56,876: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 19:18:56,876: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 19:18:56,876: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 19:18:56,877: INFO: common: created directory at: artifacts]
+[2026-02-08 19:18:56,877: INFO: common: created directory at: artifacts/data_transformation]
+[2026-02-08 19:18:56,889: INFO: data_transform: splitting the data into train and test and saved in artifacts/data_transformation]
+[2026-02-08 19:18:56,889: INFO: data_transform: train data shape: (1199, 12)]
+[2026-02-08 19:18:56,890: INFO: data_transform: test data shape: (400, 12)]
+[2026-02-08 19:18:56,890: INFO: main: >>>>>> Stage Data Transformation Stage completed <<<<<<
+
+x==========x]
+[2026-02-08 19:18:56,890: INFO: main: >>>>>> Stage Model Training Stage started <<<<<<]
+[2026-02-08 19:18:56,891: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 19:18:56,891: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 19:18:56,892: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 19:18:56,892: INFO: common: created directory at: artifacts]
+[2026-02-08 19:18:56,892: INFO: common: created directory at: artifacts/model_trainer]
+[2026-02-08 19:18:56,899: INFO: main: >>>>>> Stage Model Training Stage completed <<<<<<
+
+x==========x]
+[2026-02-08 19:18:56,899: INFO: main: >>>>>> Stage Model Evaluation Stage started <<<<<<]
+[2026-02-08 19:18:56,900: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 19:18:56,900: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 19:18:56,901: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 19:18:56,901: INFO: common: created directory at: artifacts]
+[2026-02-08 19:18:56,901: INFO: common: created directory at: artifacts/model_evaluation]
+[2026-02-08 19:18:58,451: INFO: common: json file saved at: artifacts/model_evaluation/metric.json]
+[2026-02-08 19:19:14,277: INFO: main: >>>>>> Stage Model Evaluation Stage completed <<<<<<
+
+x==========x]
+[2026-02-08 19:19:14,527: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:19:14] "GET /train HTTP/1.1" 200 -]
+[2026-02-08 19:19:45,399: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:19:45] "[33mGET /8000 HTTP/1.1[0m" 404 -]
+[2026-02-08 19:19:50,629: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:19:50] "[33mGET /8000 HTTP/1.1[0m" 404 -]
+[2026-02-08 19:19:54,821: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:19:54] "[33mGET /8080 HTTP/1.1[0m" 404 -]
+[2026-02-08 19:20:31,693: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:20:31] "[33mGET /8080 HTTP/1.1[0m" 404 -]
+[2026-02-08 19:20:32,235: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:20:32] "[33mGET /8080 HTTP/1.1[0m" 404 -]
+[2026-02-08 19:20:32,407: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:20:32] "[33mGET /8080 HTTP/1.1[0m" 404 -]
+[2026-02-08 19:20:32,570: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:20:32] "[33mGET /8080 HTTP/1.1[0m" 404 -]
+[2026-02-08 19:20:32,720: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:20:32] "[33mGET /8080 HTTP/1.1[0m" 404 -]
+[2026-02-08 19:20:32,892: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:20:32] "[33mGET /8080 HTTP/1.1[0m" 404 -]
+[2026-02-08 19:20:33,056: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:20:33] "[33mGET /8080 HTTP/1.1[0m" 404 -]
+[2026-02-08 19:20:58,979: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:20:58] "GET / HTTP/1.1" 200 -]
+[2026-02-08 19:20:59,006: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:20:59] "[33mGET /static/assets/img/form-v9.jpg HTTP/1.1[0m" 404 -]
+[2026-02-08 19:22:02,491: INFO: _internal: 127.0.0.1 - - [08/Feb/2026 19:22:02] "POST /predict HTTP/1.1" 200 -]
