@@ -1,5 +1,7 @@
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Dict
+
 
 @dataclass
 class DataIngestionConfig:
@@ -31,3 +33,14 @@ class DataModelTrainConfig:
     alpha: float
     l1_ratio: float
     target_col: str
+
+
+@dataclass
+class DataModelEvaluationConfig:
+    root_dir: Path
+    model_path: Path
+    test_data_path: Path
+    metric_file_name: Path
+    all_params: Dict
+    target_col: str
+    mlflow_uri: str

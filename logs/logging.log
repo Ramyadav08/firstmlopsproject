@@ -312,3 +312,143 @@ x==========x]
 [2026-02-08 15:51:13,994: INFO: main: >>>>>> Stage Model Training Stage completed <<<<<<
 
 x==========x]
+[2026-02-08 17:25:57,572: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 17:25:57,577: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 17:25:57,578: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 17:25:57,579: INFO: common: created directory at: artifacts]
+[2026-02-08 17:25:57,579: ERROR: 3427346407: "'ConfigBox' object has no attribute 'model_evaluation'"]
+Traceback (most recent call last):
+  File "box/box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'model_evaluation'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/box.py", line 633, in box.box.Box.__getattr__
+  File "box/box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'model_evaluation'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'model_evaluation'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/config_box.py", line 29, in box.config_box.ConfigBox.__getattr__
+  File "box/box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'model_evaluation'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'model_evaluation'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/box.py", line 633, in box.box.Box.__getattr__
+  File "box/box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'model_evaluation'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'model_evaluation'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/var/folders/k6/jx95ypzx09jb1dr13vzmb1180000gn/T/ipykernel_15640/3427346407.py", line 3, in <module>
+    model_evaluation_config=config.get_model_evaluation_config()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/k6/jx95ypzx09jb1dr13vzmb1180000gn/T/ipykernel_15640/4140206631.py", line 10, in get_model_evaluation_config
+    config=self.config.model_evaluation
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "box/config_box.py", line 31, in box.config_box.ConfigBox.__getattr__
+  File "box/box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'model_evaluation'"
+[2026-02-08 17:28:18,170: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 17:28:18,175: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 17:28:18,179: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 17:28:18,181: INFO: common: created directory at: artifacts]
+[2026-02-08 17:28:18,182: ERROR: 3427346407: "'ConfigBox' object has no attribute 'model_evaluations'"]
+Traceback (most recent call last):
+  File "box/box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'model_evaluations'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/box.py", line 633, in box.box.Box.__getattr__
+  File "box/box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'model_evaluations'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'model_evaluations'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/config_box.py", line 29, in box.config_box.ConfigBox.__getattr__
+  File "box/box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'model_evaluations'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'model_evaluations'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/box.py", line 633, in box.box.Box.__getattr__
+  File "box/box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'model_evaluations'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'model_evaluations'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/var/folders/k6/jx95ypzx09jb1dr13vzmb1180000gn/T/ipykernel_15640/3427346407.py", line 3, in <module>
+    model_evaluation_config=config.get_model_evaluation_config()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/k6/jx95ypzx09jb1dr13vzmb1180000gn/T/ipykernel_15640/3161106679.py", line 10, in get_model_evaluation_config
+    config=self.config.model_evaluations
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "box/config_box.py", line 31, in box.config_box.ConfigBox.__getattr__
+  File "box/box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'model_evaluations'"
+[2026-02-08 17:29:47,691: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 17:29:47,693: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 17:29:47,694: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 17:29:47,695: INFO: common: created directory at: artifacts]
+[2026-02-08 17:29:47,696: INFO: common: created directory at: artifacts/model_evaluation]
+[2026-02-08 17:29:47,696: ERROR: 3427346407: DataModelEvaluationConfig.__init__() got an unexpected keyword argument 'all_params']
+Traceback (most recent call last):
+  File "/var/folders/k6/jx95ypzx09jb1dr13vzmb1180000gn/T/ipykernel_15640/3427346407.py", line 3, in <module>
+    model_evaluation_config=config.get_model_evaluation_config()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/k6/jx95ypzx09jb1dr13vzmb1180000gn/T/ipykernel_15640/4140206631.py", line 15, in get_model_evaluation_config
+    model_evaluation_config=DataModelEvaluationConfig(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: DataModelEvaluationConfig.__init__() got an unexpected keyword argument 'all_params'
+[2026-02-08 17:35:22,057: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-02-08 17:35:22,063: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-02-08 17:35:22,068: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-02-08 17:35:22,070: INFO: common: created directory at: artifacts]
+[2026-02-08 17:35:22,071: INFO: common: created directory at: artifacts/model_evaluation]
+[2026-02-08 17:35:23,381: INFO: common: json file saved at: artifacts/model_evaluation/metric.json]
